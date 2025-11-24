@@ -84,7 +84,7 @@ pipeline {
         sh '''
           echo "Checking Health..."
           sleep 5
-          curl -s http://localhost:8000/health || exit 1
+          curl -s http://fastapi-app:8000/health || exit 1
         '''
       }
     }
